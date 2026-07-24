@@ -27,6 +27,7 @@
       <a href="#hikaye">Hikâyemiz</a>
       <a href="#menu">Menü</a>
       <a href="#mekan">Mekân</a>
+      <a href="#galeri">Galeri</a>
       <a href="#iletisim">İletişim</a>
       <a class="nav-cta" href="https://www.google.com/maps/search/?api=1&query=Ati+Kahve+Gençlik+Caddesi+75A+Ankara" target="_blank" rel="noopener">Yol tarifi <span>↗</span></a>
     </nav>
@@ -118,10 +119,56 @@
       </div>
     </section>
 
+    <section class="gallery-section section" id="galeri">
+      <div class="section-head reveal">
+        <p class="eyebrow">ATI’DEN KARELER</p>
+        <p class="counter">03 — 05</p>
+      </div>
+      <div class="gallery-title reveal">
+        <h2>Biraz kahve,<br><em>biraz Ati.</em></h2>
+        <p>Tezgâhtan masaya, günün en güzel anları. Fotoğraflara dokunarak yakından bakabilirsin.</p>
+      </div>
+      <div class="gallery-grid">
+        <button class="gallery-card gallery-wide reveal" type="button" data-gallery-src="assets/ati-kahve-hero.png" aria-label="Ati Kahve manzara fotoğrafını büyüt">
+          <img src="assets/ati-kahve-hero.png" alt="Kahve, San Sebastian ve Anıtkabir manzaralı Ati Kahve atmosferi" loading="lazy">
+          <span>01 · Mekân</span>
+        </button>
+        <button class="gallery-card gallery-tall reveal" type="button" data-gallery-src="assets/gallery-barista.jpg" aria-label="Latte hazırlanışı fotoğrafını büyüt">
+          <img src="assets/gallery-barista.jpg" alt="Baristanın latte art hazırlaması" loading="lazy">
+          <span>02 · Tezgâh</span>
+        </button>
+        <button class="gallery-card reveal" type="button" data-gallery-src="assets/gallery-cheesecake.jpg" aria-label="San Sebastian fotoğrafını büyüt">
+          <img src="assets/gallery-cheesecake.jpg" alt="Ati Kahve San Sebastian cheesecake ve espresso" loading="lazy">
+          <span>03 · Favori</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="location-section section" aria-labelledby="location-title">
+      <div class="section-head reveal">
+        <p class="eyebrow">HARİTA & YORUMLAR</p>
+        <p class="counter">04 — 05</p>
+      </div>
+      <div class="location-grid">
+        <div class="location-copy reveal">
+          <p class="rating"><strong>4.9</strong><span>★★★★★<small>Google misafir puanı</small></span></p>
+          <h2 id="location-title">Anıtkabir’in<br><em>hemen karşısı.</em></h2>
+          <p>Gençlik Caddesi 75A, Çankaya. Haritadan rotanı oluştur veya misafir yorumlarının tamamını Google’da incele.</p>
+          <div class="location-actions">
+            <a class="button button-dark" href="https://www.google.com/maps/search/?api=1&query=Ati+Kahve+Gençlik+Caddesi+75A+Ankara" target="_blank" rel="noopener">Google yorumları <span>↗</span></a>
+            <a class="text-link" href="tel:+905332581874">0533 258 18 74</a>
+          </div>
+        </div>
+        <div class="map-frame reveal">
+          <iframe title="Ati Kahve Google Maps konumu" src="https://www.google.com/maps?q=Ati%20Kahve%20Gen%C3%A7lik%20Caddesi%2075A%20Ankara&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
     <section class="visit section" id="iletisim">
       <div class="section-head reveal">
         <p class="eyebrow">BİZE UĞRA</p>
-        <p class="counter">04 — 04</p>
+        <p class="counter">05 — 05</p>
       </div>
       <div class="visit-grid">
         <div class="visit-title reveal">
@@ -143,5 +190,9 @@
     <p>İyi kahve. Güzel manzara. Samimi sohbet.</p>
     <p class="copyright">© <span data-year></span> Ati Kahve</p>
   </footer>
+  <dialog class="lightbox" data-lightbox>
+    <button type="button" aria-label="Fotoğrafı kapat" data-lightbox-close>×</button>
+    <img src="" alt="Büyütülmüş galeri fotoğrafı">
+  </dialog>
 </body>
 </html>

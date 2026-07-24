@@ -35,6 +35,19 @@ document.querySelectorAll("[data-filter]").forEach(button => {
   });
 });
 
+const lightbox = document.querySelector("[data-lightbox]");
+const lightboxImage = lightbox.querySelector("img");
+document.querySelectorAll("[data-gallery-src]").forEach(card => {
+  card.addEventListener("click", () => {
+    lightboxImage.src = card.dataset.gallerySrc;
+    lightbox.showModal();
+  });
+});
+document.querySelector("[data-lightbox-close]").addEventListener("click", () => lightbox.close());
+lightbox.addEventListener("click", event => {
+  if (event.target === lightbox) lightbox.close();
+});
+
 let ticking = false;
 const updateScroll = () => {
   const y = scrollY;
